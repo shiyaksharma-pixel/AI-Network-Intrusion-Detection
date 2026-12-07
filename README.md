@@ -57,10 +57,12 @@ streamlit run app.py
 - Improved model accuracy.
 - Automated security alerts.
 
-👩‍💻 Developed By
+👩‍💻 Project Contributors
 
-- Shiya Sharma
-- Kanak Wadhwa
+- Kanak Wadhwa (@kanakwadhwa-tech)
+- Shiyak Sharma (@shiyaksharma-pixel)
+
+This project was collaboratively developed by both contributors.
 
 📜 Purpose
 
